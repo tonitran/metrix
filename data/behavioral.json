@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "category": "Leadership",
+    "question": "Tell me about a time you led a project without formal authority.",
+    "status": "Ready",
+    "pinnedAt": 1795392394036,
+    "deepDive": "## Migrating the billing service\n- **Situation:** Three teams depended on a legacy billing service with frequent outages.\n- **Task:** Coordinate a migration to the new platform without a dedicated PM.\n- **Action:** Wrote the RFC, ran weekly syncs, and split the work into reversible steps.\n- **Result:** Cut billing incidents by **70%** and finished a sprint early."
+  },
+  {
+    "id": 2,
+    "category": "Conflict",
+    "question": "Describe a disagreement with a teammate and how you resolved it.",
+    "status": "Drafted",
+    "deepDive": "## Cache vs. denormalize\n- **Situation:** A teammate and I disagreed on how to speed up a slow dashboard.\n- **Task:** Reach a decision the team could commit to.\n- **Action:** Prototyped both options and compared p95 latency and complexity.\n- **Result:** Picked the cache; the data made the call easy for both of us."
+  },
+  {
+    "id": 3,
+    "category": "Failure",
+    "question": "Tell me about a time something you built failed in production.",
+    "status": "Drafted",
+    "deepDive": ""
+  },
+  {
+    "id": 4,
+    "category": "Impact",
+    "question": "What is the most impactful thing you shipped?",
+    "status": "Ready",
+    "deepDive": "## Search relevance\n- **Situation:** Users could not find items with typos.\n- **Task:** Improve search quality.\n- **Action:** Added fuzzy matching and offline evaluation.\n- **Result:** Search click-through up **12%**."
+  },
+  {
+    "id": 5,
+    "category": "Ambiguity",
+    "question": "Tell me about a project with unclear requirements.",
+    "status": "Not Started",
+    "deepDive": ""
+  },
+  {
+    "id": 6,
+    "category": "Mentorship",
+    "question": "How have you helped a junior engineer grow?",
+    "status": "Not Started",
+    "deepDive": ""
+  },
+  {
+    "id": 7,
+    "category": "Technical Judgment",
+    "question": "What part of a feature did you cut during scoping, and why?",
+    "status": "Drafted",
+    "deepDive": ""
+  }
+]

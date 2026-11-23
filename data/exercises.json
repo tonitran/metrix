@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ex1",
+    "name": "Squat",
+    "kind": "weighted",
+    "goal": {
+      "weight": 95,
+      "reps": 8,
+      "sets": 3
+    },
+    "group": "Legs",
+    "secondary": [
+      "Glutes"
+    ]
+  },
+  {
+    "id": "ex2",
+    "name": "Deadlift",
+    "kind": "weighted",
+    "goal": {
+      "weight": 135,
+      "reps": 5,
+      "sets": 3
+    },
+    "group": "Back",
+    "secondary": [
+      "Legs",
+      "Glutes"
+    ]
+  },
+  {
+    "id": "ex3",
+    "name": "Bench",
+    "kind": "weighted",
+    "goal": {
+      "weight": 75,
+      "reps": 8,
+      "sets": 3
+    },
+    "group": "Chest",
+    "secondary": [
+      "Arms",
+      "Shoulders"
+    ]
+  },
+  {
+    "id": "ex4",
+    "name": "Rows",
+    "kind": "weighted",
+    "goal": {
+      "weight": 50,
+      "reps": 10,
+      "sets": 3
+    },
+    "group": "Back",
+    "secondary": [
+      "Arms"
+    ]
+  },
+  {
+    "id": "ex5",
+    "name": "Split Lunge",
+    "kind": "weighted",
+    "goal": {
+      "weight": 25,
+      "reps": 10,
+      "sets": 2
+    },
+    "group": "Legs",
+    "secondary": [
+      "Glutes"
+    ]
+  },
+  {
+    "id": "ex6",
+    "name": "Push-ups",
+    "kind": "bodyweight",
+    "goal": {
+      "reps": 15,
+      "sets": 3
+    },
+    "group": "Chest",
+    "secondary": [
+      "Arms",
+      "Core"
+    ]
+  },
+  {
+    "id": "ex7",
+    "name": "Plank",
+    "kind": "timed",
+    "goal": {
+      "seconds": 60,
+      "sets": 2
+    },
+    "group": "Core",
+    "secondary": [
+      "Shoulders"
+    ]
+  }
+]

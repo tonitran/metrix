@@ -1,0 +1,819 @@
+[
+  {
+    "id": 1,
+    "type": "Review",
+    "date": "2026-06-25",
+    "problem": "Valid Parentheses",
+    "description": "",
+    "categories": [
+      "Stack"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 2,
+    "type": "Prep",
+    "date": "2026-06-26",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 3,
+    "type": "LeetCode",
+    "date": "2026-07-03",
+    "problem": "Coin Change",
+    "description": "",
+    "categories": [
+      "Dynamic Programming"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 4,
+    "type": "System Design",
+    "date": "2026-07-05",
+    "problem": "",
+    "description": "Design a news feed",
+    "categories": [
+      "System Design"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 5,
+    "type": "Prep",
+    "date": "2026-07-06",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 2,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 6,
+    "type": "Interview",
+    "date": "2026-07-09",
+    "problem": "Longest Substring Without Repeating Characters",
+    "description": "",
+    "categories": [
+      "Sliding Window"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 7,
+    "type": "Review",
+    "date": "2026-07-11",
+    "problem": "LRU Cache",
+    "description": "",
+    "categories": [
+      "Design",
+      "Linked List"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 8,
+    "type": "LeetCode",
+    "date": "2026-07-14",
+    "problem": "Climbing Stairs",
+    "description": "",
+    "categories": [
+      "Dynamic Programming"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 9,
+    "type": "System Design",
+    "date": "2026-07-15",
+    "problem": "",
+    "description": "Design a news feed",
+    "categories": [
+      "System Design"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 10,
+    "type": "LeetCode",
+    "date": "2026-07-18",
+    "problem": "Median of Two Sorted Arrays",
+    "description": "",
+    "categories": [
+      "Binary Search"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 11,
+    "type": "System Design",
+    "date": "2026-07-21",
+    "problem": "",
+    "description": "Design a URL shortener",
+    "categories": [
+      "System Design"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 12,
+    "type": "LeetCode",
+    "date": "2026-07-23",
+    "problem": "Number of Islands",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 13,
+    "type": "Interview",
+    "date": "2026-07-31",
+    "problem": "Course Schedule",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "Topological Sort"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 14,
+    "type": "LeetCode",
+    "date": "2026-08-08",
+    "problem": "Trapping Rain Water",
+    "description": "",
+    "categories": [
+      "Two Pointers"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": "Needed a hint for the DP state"
+  },
+  {
+    "id": 15,
+    "type": "Prep",
+    "date": "2026-08-12",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 16,
+    "type": "LeetCode",
+    "date": "2026-08-20",
+    "problem": "Two Sum",
+    "description": "",
+    "categories": [
+      "Arrays",
+      "Hashing"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 17,
+    "type": "System Design",
+    "date": "2026-08-21",
+    "problem": "",
+    "description": "Design a chat service",
+    "categories": [
+      "System Design"
+    ],
+    "points": 2,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 18,
+    "type": "Prep",
+    "date": "2026-08-23",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 2,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 19,
+    "type": "System Design",
+    "date": "2026-08-25",
+    "problem": "",
+    "description": "Design a chat service",
+    "categories": [
+      "System Design"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 20,
+    "type": "LeetCode",
+    "date": "2026-08-27",
+    "problem": "Two Sum",
+    "description": "",
+    "categories": [
+      "Arrays",
+      "Hashing"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 21,
+    "type": "Prep",
+    "date": "2026-08-30",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 22,
+    "type": "Prep",
+    "date": "2026-09-02",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": "Revisit the edge cases"
+  },
+  {
+    "id": 23,
+    "type": "LeetCode",
+    "date": "2026-09-03",
+    "problem": "Course Schedule",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "Topological Sort"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": "Revisit the edge cases"
+  },
+  {
+    "id": 24,
+    "type": "Review",
+    "date": "2026-09-08",
+    "problem": "Number of Islands",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": "Needed a hint for the DP state"
+  },
+  {
+    "id": 25,
+    "type": "LeetCode",
+    "date": "2026-09-11",
+    "problem": "Word Ladder",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 26,
+    "type": "Prep",
+    "date": "2026-09-15",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 27,
+    "type": "LeetCode",
+    "date": "2026-09-17",
+    "problem": "Valid Parentheses",
+    "description": "",
+    "categories": [
+      "Stack"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 28,
+    "type": "LeetCode",
+    "date": "2026-09-19",
+    "problem": "Number of Islands",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 29,
+    "type": "LeetCode",
+    "date": "2026-10-03",
+    "problem": "Word Ladder",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 30,
+    "type": "LeetCode",
+    "date": "2026-10-07",
+    "problem": "Kth Largest Element",
+    "description": "",
+    "categories": [
+      "Heap"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 31,
+    "type": "LeetCode",
+    "date": "2026-10-08",
+    "problem": "Word Ladder",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 32,
+    "type": "Prep",
+    "date": "2026-10-09",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 33,
+    "type": "LeetCode",
+    "date": "2026-10-12",
+    "problem": "Course Schedule",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "Topological Sort"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 34,
+    "type": "System Design",
+    "date": "2026-10-17",
+    "problem": "",
+    "description": "Design a chat service",
+    "categories": [
+      "System Design"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 35,
+    "type": "LeetCode",
+    "date": "2026-10-21",
+    "problem": "Two Sum",
+    "description": "",
+    "categories": [
+      "Arrays",
+      "Hashing"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 36,
+    "type": "LeetCode",
+    "date": "2026-10-24",
+    "problem": "Longest Substring Without Repeating Characters",
+    "description": "",
+    "categories": [
+      "Sliding Window"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 37,
+    "type": "Review",
+    "date": "2026-10-25",
+    "problem": "Climbing Stairs",
+    "description": "",
+    "categories": [
+      "Dynamic Programming"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 38,
+    "type": "Prep",
+    "date": "2026-10-26",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 39,
+    "type": "LeetCode",
+    "date": "2026-10-27",
+    "problem": "Kth Largest Element",
+    "description": "",
+    "categories": [
+      "Heap"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 40,
+    "type": "Review",
+    "date": "2026-10-28",
+    "problem": "Binary Tree Level Order Traversal",
+    "description": "",
+    "categories": [
+      "Trees",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 41,
+    "type": "Review",
+    "date": "2026-10-29",
+    "problem": "Coin Change",
+    "description": "",
+    "categories": [
+      "Dynamic Programming"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 42,
+    "type": "LeetCode",
+    "date": "2026-10-31",
+    "problem": "Valid Parentheses",
+    "description": "",
+    "categories": [
+      "Stack"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 43,
+    "type": "LeetCode",
+    "date": "2026-11-01",
+    "problem": "Median of Two Sorted Arrays",
+    "description": "",
+    "categories": [
+      "Binary Search"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 44,
+    "type": "Interview",
+    "date": "2026-11-02",
+    "problem": "Median of Two Sorted Arrays",
+    "description": "",
+    "categories": [
+      "Binary Search"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "Yes",
+    "comments": "Clean O(n) solution"
+  },
+  {
+    "id": 45,
+    "type": "Prep",
+    "date": "2026-11-03",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 46,
+    "type": "LeetCode",
+    "date": "2026-11-05",
+    "problem": "Coin Change",
+    "description": "",
+    "categories": [
+      "Dynamic Programming"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 47,
+    "type": "Interview",
+    "date": "2026-11-06",
+    "problem": "Merge Intervals",
+    "description": "",
+    "categories": [
+      "Intervals",
+      "Sorting"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": "Revisit the edge cases"
+  },
+  {
+    "id": 48,
+    "type": "Review",
+    "date": "2026-11-08",
+    "problem": "Number of Islands",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 49,
+    "type": "LeetCode",
+    "date": "2026-11-10",
+    "problem": "Valid Parentheses",
+    "description": "",
+    "categories": [
+      "Stack"
+    ],
+    "points": 1,
+    "rating": "Easy",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 50,
+    "type": "LeetCode",
+    "date": "2026-11-13",
+    "problem": "Median of Two Sorted Arrays",
+    "description": "",
+    "categories": [
+      "Binary Search"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "No",
+    "comments": "Needed a hint for the DP state"
+  },
+  {
+    "id": 51,
+    "type": "LeetCode",
+    "date": "2026-11-14",
+    "problem": "Word Ladder",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 52,
+    "type": "LeetCode",
+    "date": "2026-11-16",
+    "problem": "Number of Islands",
+    "description": "",
+    "categories": [
+      "Graphs",
+      "BFS"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 53,
+    "type": "Interview",
+    "date": "2026-11-17",
+    "problem": "Merge Intervals",
+    "description": "",
+    "categories": [
+      "Intervals",
+      "Sorting"
+    ],
+    "points": 2,
+    "rating": "Medium",
+    "usedSolution": "No",
+    "comments": ""
+  },
+  {
+    "id": 54,
+    "type": "LeetCode",
+    "date": "2026-11-18",
+    "problem": "Trapping Rain Water",
+    "description": "",
+    "categories": [
+      "Two Pointers"
+    ],
+    "points": 3,
+    "rating": "Hard",
+    "usedSolution": "Yes",
+    "comments": ""
+  },
+  {
+    "id": 55,
+    "type": "System Design",
+    "date": "2026-11-19",
+    "problem": "",
+    "description": "Design a URL shortener",
+    "categories": [
+      "System Design"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 56,
+    "type": "System Design",
+    "date": "2026-11-20",
+    "problem": "",
+    "description": "Design a chat service",
+    "categories": [
+      "System Design"
+    ],
+    "points": 1,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  },
+  {
+    "id": 57,
+    "type": "Prep",
+    "date": "2026-11-22",
+    "problem": "",
+    "description": "Behavioral story practice",
+    "categories": [
+      "Behavioral"
+    ],
+    "points": 3,
+    "rating": "",
+    "usedSolution": "",
+    "comments": ""
+  }
+]

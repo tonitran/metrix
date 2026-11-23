@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1700000000078,
+    "date": "2026-09-13",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "65x8 65x6 65x9"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "75x6 75x7 75x7"
+      },
+      {
+        "name": "Rows",
+        "raw": "35x11 35x12 35x11"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x14 x10 x12"
+      },
+      {
+        "name": "Plank",
+        "raw": "58s 65s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000079,
+    "date": "2026-09-17",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "70x6 70x6 70x8"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "80x6 80x7"
+      },
+      {
+        "name": "Rows",
+        "raw": "35x8 35x9 35x8"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x15 x13 x15"
+      },
+      {
+        "name": "Plank",
+        "raw": "61s 54s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000080,
+    "date": "2026-09-18",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "70x8 70x10 70x7"
+      },
+      {
+        "name": "Bench",
+        "raw": "80x5 80x8 80x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "35x11 35x8 35x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x15 x16 x17"
+      },
+      {
+        "name": "Plank",
+        "raw": "51s 40s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000081,
+    "date": "2026-09-21",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "70x8 70x9 70x10"
+      },
+      {
+        "name": "Bench",
+        "raw": "80x7 80x5 80x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "35x9 35x10 35x9"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x16 x10 x13"
+      },
+      {
+        "name": "Plank",
+        "raw": "45s 58s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000082,
+    "date": "2026-09-24",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "70x7 70x7 70x7"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "85x7 85x7 85x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x9 40x11 40x9"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x16 x15 x17"
+      },
+      {
+        "name": "Plank",
+        "raw": "54s 63s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000083,
+    "date": "2026-09-29",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "75x7 75x10 75x7"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "85x5 85x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x9 40x8 40x10"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x12 x15 x10"
+      },
+      {
+        "name": "Plank",
+        "raw": "44s 75s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000084,
+    "date": "2026-10-01",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "75x6 75x7 75x9"
+      },
+      {
+        "name": "Bench",
+        "raw": "90x6 90x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x11 40x9 40x9"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x17 x15 x13"
+      },
+      {
+        "name": "Plank",
+        "raw": "63s 53s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000085,
+    "date": "2026-10-02",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "75x6 75x7 75x8"
+      },
+      {
+        "name": "Bench",
+        "raw": "90x8 90x5 90x6"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x12 40x11 40x11"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x17 x17 x15"
+      },
+      {
+        "name": "Plank",
+        "raw": "62s 57s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000086,
+    "date": "2026-10-03",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "75x7 75x6 75x6"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "90x7 90x6 90x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x9 40x8 40x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x11 x13 x18"
+      },
+      {
+        "name": "Plank",
+        "raw": "72s 44s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000087,
+    "date": "2026-10-05",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "80x10 80x9 80x6"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "90x6 90x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x8 40x12 40x8"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x17 x12 x11"
+      },
+      {
+        "name": "Plank",
+        "raw": "47s 41s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000088,
+    "date": "2026-10-06",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "80x9 80x6 80x10"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "90x6 90x7 90x7"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x11 40x8 40x8"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x13 x16 x14"
+      },
+      {
+        "name": "Plank",
+        "raw": "68s 67s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000089,
+    "date": "2026-10-08",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "80x8 80x6 80x9"
+      },
+      {
+        "name": "Bench",
+        "raw": "95x8 95x8 95x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "40x10 40x8 40x10"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x18 x15 x13"
+      },
+      {
+        "name": "Plank",
+        "raw": "64s 43s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000090,
+    "date": "2026-10-23",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "90x6 90x7 90x10"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "100x5 100x6 100x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "45x8 45x9 45x11"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x12 x13 x17"
+      },
+      {
+        "name": "Plank",
+        "raw": "64s 74s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000091,
+    "date": "2026-10-25",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "90x9 90x10 90x9"
+      },
+      {
+        "name": "Bench",
+        "raw": "105x5 105x6 105x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "45x8 45x9 45x10"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x14 x13 x12"
+      },
+      {
+        "name": "Plank",
+        "raw": "48s 61s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000092,
+    "date": "2026-10-26",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "90x8 90x7 90x8"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "105x8 105x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "45x11 45x10 45x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x14 x11 x10"
+      },
+      {
+        "name": "Plank",
+        "raw": "44s 40s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000093,
+    "date": "2026-10-31",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "95x8 95x9 95x6"
+      },
+      {
+        "name": "Bench",
+        "raw": "105x6 105x6"
+      },
+      {
+        "name": "Rows",
+        "raw": "50x11 50x9 50x8"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x11 x10 x11"
+      },
+      {
+        "name": "Plank",
+        "raw": "63s 44s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000094,
+    "date": "2026-11-04",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "95x9 95x7 95x6"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "110x8 110x6 110x8"
+      },
+      {
+        "name": "Rows",
+        "raw": "50x11 50x9 50x8"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x10 x11 x11"
+      },
+      {
+        "name": "Plank",
+        "raw": "56s 48s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000095,
+    "date": "2026-11-06",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "95x6 95x8 95x7"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "110x6 110x5 110x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "50x9 50x11 50x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x11 x18 x10"
+      },
+      {
+        "name": "Plank",
+        "raw": "53s 61s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000096,
+    "date": "2026-11-07",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "95x7 95x6 95x7"
+      },
+      {
+        "name": "Bench",
+        "raw": "110x5 110x6 110x6"
+      },
+      {
+        "name": "Rows",
+        "raw": "50x10 50x10 50x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x16 x17 x16"
+      },
+      {
+        "name": "Plank",
+        "raw": "66s 73s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000097,
+    "date": "2026-11-11",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "100x7 100x8 100x7"
+      },
+      {
+        "name": "Deadlift",
+        "raw": "115x8 115x7"
+      },
+      {
+        "name": "Rows",
+        "raw": "50x8 50x9 50x11"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x16 x10 x14"
+      },
+      {
+        "name": "Plank",
+        "raw": "73s 65s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000098,
+    "date": "2026-11-16",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "100x6 100x9 100x10"
+      },
+      {
+        "name": "Bench",
+        "raw": "115x5 115x5"
+      },
+      {
+        "name": "Rows",
+        "raw": "55x10 55x8 55x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x18 x17 x17"
+      },
+      {
+        "name": "Plank",
+        "raw": "68s 53s"
+      }
+    ]
+  },
+  {
+    "id": 1700000000099,
+    "date": "2026-11-19",
+    "exercises": [
+      {
+        "name": "Squat",
+        "raw": "105x6 105x9 105x9"
+      },
+      {
+        "name": "Bench",
+        "raw": "120x6 120x7"
+      },
+      {
+        "name": "Rows",
+        "raw": "55x11 55x9 55x12"
+      },
+      {
+        "name": "Push-ups",
+        "raw": "x10 x17 x14"
+      },
+      {
+        "name": "Plank",
+        "raw": "58s 41s"
+      }
+    ]
+  }
+]

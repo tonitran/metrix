@@ -1,0 +1,74 @@
+{
+  "Keystone Fintech": {
+    "size": "Small (50-200)",
+    "employees": "~6618",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Quarry Systems": {
+    "size": "Startup (<50)",
+    "employees": "~2162",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Northwind Analytics": {
+    "size": "Small (50-200)",
+    "employees": "~5487",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Acorn Insurance": {
+    "size": "Enterprise (5000+)",
+    "employees": "~6305",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Meridian Maps": {
+    "size": "Mid (200-1000)",
+    "employees": "~2827",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Ember Labs": {
+    "size": "Startup (<50)",
+    "employees": "~2704",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Zephyr Weather": {
+    "size": "Small (50-200)",
+    "employees": "~6423",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Willow Edu": {
+    "size": "Large (1000-5000)",
+    "employees": "~3294",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Delta Observability": {
+    "size": "Large (1000-5000)",
+    "employees": "~7980",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Foxglove Music": {
+    "size": "Small (50-200)",
+    "employees": "~1829",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Upland Ag": {
+    "size": "Small (50-200)",
+    "employees": "~5207",
+    "source": "sample",
+    "checked": "2026-11-12"
+  },
+  "Brightline Health": {
+    "size": "Small (50-200)",
+    "employees": "~1264",
+    "source": "sample",
+    "checked": "2026-11-12"
+  }
+}

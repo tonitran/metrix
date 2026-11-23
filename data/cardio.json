@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "date": "2026-08-24",
+    "type": "Jog",
+    "effort": 1,
+    "minutes": 15,
+    "avgBpm": 123,
+    "maxBpm": null
+  },
+  {
+    "id": 2,
+    "date": "2026-08-29",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 25,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 3,
+    "date": "2026-09-02",
+    "type": "Jog",
+    "effort": 1,
+    "minutes": 45,
+    "avgBpm": 135,
+    "maxBpm": null
+  },
+  {
+    "id": 4,
+    "date": "2026-09-04",
+    "type": "Static HIIT",
+    "effort": 3,
+    "minutes": 30,
+    "avgBpm": 168,
+    "maxBpm": 184
+  },
+  {
+    "id": 5,
+    "date": "2026-09-06",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 30,
+    "avgBpm": 129,
+    "maxBpm": 151
+  },
+  {
+    "id": 6,
+    "date": "2026-09-08",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 30,
+    "avgBpm": 161,
+    "maxBpm": 184
+  },
+  {
+    "id": 7,
+    "date": "2026-09-14",
+    "type": "Static HIIT",
+    "effort": 2,
+    "minutes": 30,
+    "avgBpm": 159,
+    "maxBpm": 182
+  },
+  {
+    "id": 8,
+    "date": "2026-09-15",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 30,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 9,
+    "date": "2026-09-16",
+    "type": "Static HIIT",
+    "effort": 3,
+    "minutes": 25,
+    "avgBpm": 159,
+    "maxBpm": 175
+  },
+  {
+    "id": 10,
+    "date": "2026-09-18",
+    "type": "Static HIIT",
+    "effort": 2,
+    "minutes": 20,
+    "avgBpm": 120,
+    "maxBpm": null
+  },
+  {
+    "id": 11,
+    "date": "2026-09-24",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 30,
+    "avgBpm": 136,
+    "maxBpm": 156
+  },
+  {
+    "id": 12,
+    "date": "2026-09-29",
+    "type": "Jog",
+    "effort": 1,
+    "minutes": 25,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 13,
+    "date": "2026-10-05",
+    "type": "Run",
+    "effort": 3,
+    "minutes": 30,
+    "avgBpm": 125,
+    "maxBpm": 137
+  },
+  {
+    "id": 14,
+    "date": "2026-10-06",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 30,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 15,
+    "date": "2026-10-08",
+    "type": "Static HIIT",
+    "effort": 3,
+    "minutes": 45,
+    "avgBpm": 175,
+    "maxBpm": null
+  },
+  {
+    "id": 16,
+    "date": "2026-10-09",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 45,
+    "avgBpm": 150,
+    "maxBpm": 180
+  },
+  {
+    "id": 17,
+    "date": "2026-10-12",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 20,
+    "avgBpm": 144,
+    "maxBpm": 159
+  },
+  {
+    "id": 18,
+    "date": "2026-10-15",
+    "type": "Run",
+    "effort": 2,
+    "minutes": 20,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 19,
+    "date": "2026-10-20",
+    "type": "Run",
+    "effort": 2,
+    "minutes": 30,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 20,
+    "date": "2026-10-21",
+    "type": "Run",
+    "effort": 3,
+    "minutes": 20,
+    "avgBpm": 144,
+    "maxBpm": null
+  },
+  {
+    "id": 21,
+    "date": "2026-10-25",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 25,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 22,
+    "date": "2026-10-28",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 30,
+    "avgBpm": 130,
+    "maxBpm": null
+  },
+  {
+    "id": 23,
+    "date": "2026-10-30",
+    "type": "Static HIIT",
+    "effort": 2,
+    "minutes": 30,
+    "avgBpm": 157,
+    "maxBpm": 172
+  },
+  {
+    "id": 24,
+    "date": "2026-11-08",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 20,
+    "avgBpm": 168,
+    "maxBpm": null
+  },
+  {
+    "id": 25,
+    "date": "2026-11-09",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 25,
+    "avgBpm": 126,
+    "maxBpm": null
+  },
+  {
+    "id": 26,
+    "date": "2026-11-12",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 20,
+    "avgBpm": 164,
+    "maxBpm": 194
+  },
+  {
+    "id": 27,
+    "date": "2026-11-14",
+    "type": "Walk",
+    "effort": 1,
+    "minutes": 20,
+    "avgBpm": 119,
+    "maxBpm": null
+  },
+  {
+    "id": 28,
+    "date": "2026-11-16",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 15,
+    "avgBpm": 158,
+    "maxBpm": null
+  },
+  {
+    "id": 29,
+    "date": "2026-11-17",
+    "type": "Jog",
+    "effort": 1,
+    "minutes": 30,
+    "avgBpm": null,
+    "maxBpm": null
+  },
+  {
+    "id": 30,
+    "date": "2026-11-18",
+    "type": "Run",
+    "effort": 3,
+    "minutes": 45,
+    "avgBpm": 138,
+    "maxBpm": 150
+  },
+  {
+    "id": 31,
+    "date": "2026-11-22",
+    "type": "Jog",
+    "effort": 2,
+    "minutes": 25,
+    "avgBpm": null,
+    "maxBpm": null
+  }
+]

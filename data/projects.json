@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Real-time order pipeline",
+    "context": "Example Co · Senior Engineer · 2023–2024",
+    "stack": "Go, Kafka, Postgres, AWS",
+    "pitch": "Replaced a synchronous checkout flow with an event-driven pipeline, cutting p99 latency from **2s to 300ms**.",
+    "situation": "Checkout called five services synchronously:\n- p99 of **2s** at peak\n- three outages in one quarter",
+    "task": "Lead the redesign across three teams without pausing feature work.",
+    "action": "1. Proposed the outbox pattern\n2. Migrated one consumer at a time behind a flag\n\n| Option | Chosen |\n|---|:--:|\n| Queue service | |\n| Kafka | ✓ |",
+    "result": "p99 down to **300ms**, zero checkout outages for two quarters.",
+    "notes": "- Likely follow-up: exactly-once vs. at-least-once\n- Numbers to double-check before interviews",
+    "status": "Ready"
+  },
+  {
+    "id": 2,
+    "name": "Internal feature-flag service",
+    "context": "Sample Inc · Engineer · 2021",
+    "stack": "TypeScript, Redis",
+    "pitch": "",
+    "situation": "Every release needed a deploy to toggle features.",
+    "task": "",
+    "action": "",
+    "result": "",
+    "notes": "",
+    "status": "Drafted"
+  }
+]

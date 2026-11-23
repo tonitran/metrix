@@ -1,0 +1,74 @@
+{
+  "mq-what": {
+    "status": "Shaky",
+    "notes": "## My summary\nA queue **decouples** producers from consumers so each can scale and fail independently."
+  },
+  "mq-queue-vs-log": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-pubsub-vs-p2p": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-events-vs-commands": {
+    "status": "Shaky",
+    "notes": ""
+  },
+  "mq-vs-rpc": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-anatomy": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-push-pull": {
+    "status": "Shaky",
+    "notes": ""
+  },
+  "mq-benefits": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-load-leveling": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-fault-isolation": {
+    "status": "Shaky",
+    "notes": ""
+  },
+  "mq-scaling": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-drawbacks": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-eventual-consistency-ux": {
+    "status": "Shaky",
+    "notes": ""
+  },
+  "mq-debugging": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-overuse": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-delivery-semantics": {
+    "status": "Shaky",
+    "notes": ""
+  },
+  "mq-idempotency": {
+    "status": "Confident",
+    "notes": ""
+  },
+  "mq-dual-write": {
+    "status": "Confident",
+    "notes": ""
+  }
+}
